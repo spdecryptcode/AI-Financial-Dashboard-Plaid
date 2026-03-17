@@ -1,0 +1,41 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# Database
+sqlalchemy>=2.0.36
+asyncpg>=0.30.0
+alembic>=1.14.0
+psycopg2-binary>=2.9.10
+greenlet>=3.0.0              # required by SQLAlchemy async engine
+
+# LangGraph + LangChain
+langgraph==1.1.2
+langchain-core>=0.3.33
+langchain-ollama>=0.2.3
+langchain-openai>=0.2.14
+langgraph-checkpoint-postgres>=2.0.12
+psycopg[binary]>=3.1.0         # required by langgraph-checkpoint-postgres
+
+# Pydantic
+pydantic>=2.10.4
+pydantic-settings>=2.7.0
+
+# Plaid
+plaid-python>=28.0.0
+
+# Security
+cryptography>=43.0.3
+
+# Redis
+redis[asyncio]>=5.2.1
+
+# Scheduler
+apscheduler==3.10.4
+
+# Data / simulations
+numpy>=2.2.1
+scipy>=1.15.0
+
+# HTTP client (for ChatOllama timeout)
+httpx>=0.28.1
